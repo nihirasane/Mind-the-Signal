@@ -1,0 +1,673 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Neural Data | Mind the Signal</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    .data-hero {
+      padding: 75px 25px 60px;
+      background: linear-gradient(135deg, #101d35, #193d60);
+      color: white;
+    }
+
+    .data-hero-inner {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .data-hero .eyebrow {
+      color: #80d6d1;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .data-hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1.08;
+      max-width: 850px;
+      margin: 18px 0;
+    }
+
+    .data-hero .subtitle {
+      max-width: 720px;
+      color: #d5e3ef;
+      font-size: 1.15rem;
+      line-height: 1.7;
+    }
+
+    .data-content {
+      max-width: 1000px;
+      margin: auto;
+      padding: 45px 25px 85px;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 700;
+      margin-bottom: 35px;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .intro-text {
+      font-size: 1.08rem;
+      line-height: 1.85;
+      color: #536176;
+      max-width: 850px;
+    }
+
+    .lifecycle {
+      margin: 45px 0 65px;
+      padding: 30px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+    }
+
+    .lifecycle h2 {
+      color: var(--navy);
+      margin-top: 0;
+    }
+
+    .lifecycle-flow {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .lifecycle-step {
+      text-align: center;
+      padding: 18px 10px;
+      background: #edf4f8;
+      border-radius: 12px;
+      position: relative;
+    }
+
+    .lifecycle-step .step-number {
+      color: var(--blue);
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .lifecycle-step h3 {
+      color: var(--navy);
+      font-size: 1rem;
+      margin: 10px 0 6px;
+    }
+
+    .lifecycle-step p {
+      color: #64748b;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .data-section {
+      margin: 65px 0;
+      scroll-margin-top: 30px;
+    }
+
+    .section-label {
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 0.8rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .data-section h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin: 10px 0 20px;
+    }
+
+    .data-section p {
+      color: #536176;
+      line-height: 1.85;
+      margin: 15px 0;
+    }
+
+    .data-card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin: 30px 0;
+    }
+
+    .data-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 23px;
+    }
+
+    .data-card h3 {
+      color: var(--navy);
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+    }
+
+    .data-card p {
+      font-size: 0.95rem;
+      margin: 0;
+    }
+
+    .data-note {
+      background: #edf5f7;
+      border-left: 4px solid #4ba9aa;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin: 30px 0;
+    }
+
+    .data-note strong {
+      color: var(--navy);
+    }
+
+    .data-note p {
+      margin: 8px 0 0;
+    }
+
+    .access-list {
+      margin: 25px 0;
+      display: grid;
+      gap: 14px;
+    }
+
+    .access-item {
+      display: grid;
+      grid-template-columns: 175px 1fr;
+      gap: 20px;
+      padding: 20px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    .access-item h3 {
+      color: var(--navy);
+      font-size: 1rem;
+      margin: 0;
+    }
+
+    .access-item p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .privacy-section {
+      background: #12243d;
+      color: white;
+      border-radius: 18px;
+      padding: 35px;
+      margin-top: 70px;
+    }
+
+    .privacy-section h2 {
+      color: white;
+      margin-top: 0;
+    }
+
+    .privacy-section p {
+      color: #d5e3ef;
+      line-height: 1.8;
+    }
+
+    .privacy-section .question {
+      color: #a9e4df;
+      font-size: 1.2rem;
+      font-weight: 750;
+      margin-top: 25px;
+    }
+
+    .next-link {
+      display: inline-block;
+      margin-top: 15px;
+      color: white;
+      text-decoration: none;
+      border: 1px solid #80d6d1;
+      padding: 11px 17px;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+
+    .next-link:hover {
+      background: rgba(128,214,209,0.12);
+    }
+
+    @media (max-width: 750px) {
+      .lifecycle-flow {
+        grid-template-columns: 1fr;
+      }
+
+      .data-card-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .access-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+
+      .privacy-section {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header class="data-hero">
+    <div class="data-hero-inner">
+      <p class="eyebrow">Understanding BCIs / Neural Data</p>
+
+      <h1>From Neural Signal to Stored Data</h1>
+
+      <p class="subtitle">
+        A brain-computer interface does more than detect brain activity.
+        It transforms biological signals into digital information that
+        can be interpreted, stored, and sometimes shared.
+      </p>
+    </div>
+  </header>
+
+  <main class="data-content">
+
+    <a href="index.html" class="back-link">
+      ← Back to Understanding BCIs
+    </a>
+
+    <p class="intro-text">
+      When someone uses a brain-computer interface, the process begins
+      with signals generated by the body. Sensors collect these signals,
+      software processes them, and algorithms interpret patterns to
+      produce an output. Depending on the device, some of this
+      information may also be saved or shared with other parties.
+      <br><br>
+      Understanding this process is important because the information
+      produced by a BCI does not necessarily stop at the device itself.
+      It can move through several stages, each involving different
+      technologies and people.
+    </p>
+
+    <!-- DATA LIFECYCLE OVERVIEW -->
+
+    <section class="lifecycle">
+      <h2>The neural data lifecycle</h2>
+
+      <p>
+        Follow the journey from biological activity to digital information.
+      </p>
+
+      <div class="lifecycle-flow">
+
+        <div class="lifecycle-step">
+          <span class="step-number">01</span>
+          <h3>Sensing</h3>
+          <p>Collecting signals from the body</p>
+        </div>
+
+        <div class="lifecycle-step">
+          <span class="step-number">02</span>
+          <h3>Processing</h3>
+          <p>Cleaning and organizing signals</p>
+        </div>
+
+        <div class="lifecycle-step">
+          <span class="step-number">03</span>
+          <h3>Interpretation</h3>
+          <p>Translating patterns into information</p>
+        </div>
+
+        <div class="lifecycle-step">
+          <span class="step-number">04</span>
+          <h3>Storage</h3>
+          <p>Saving recordings and results</p>
+        </div>
+
+        <div class="lifecycle-step">
+          <span class="step-number">05</span>
+          <h3>Access</h3>
+          <p>Using or sharing the information</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- 01 SENSING -->
+
+    <section class="data-section">
+      <span class="section-label">01 / Sensing</span>
+
+      <h2>What does a BCI actually measure?</h2>
+
+      <p>
+        The brain communicates through electrical and chemical activity.
+        BCIs use sensors to detect certain measurable signals associated
+        with this activity. The type of signal collected depends on the
+        technology being used.
+      </p>
+
+      <div class="data-card-grid">
+
+        <article class="data-card">
+          <h3>Electrical signals</h3>
+          <p>
+            Many BCIs measure electrical activity produced by groups of
+            neurons. Electroencephalography (EEG), for example, uses
+            sensors placed on the scalp. Other systems use electrodes
+            placed on or inside the brain to record signals more directly.
+          </p>
+        </article>
+
+        <article class="data-card">
+          <h3>Magnetic signals</h3>
+          <p>
+            Some brain-imaging technologies measure the tiny magnetic
+            fields associated with neural activity. Magnetoencephalography
+            (MEG) is one example, although it is generally used in
+            specialized research and clinical settings rather than
+            everyday wearable BCIs.
+          </p>
+        </article>
+
+      </div>
+
+      <div class="data-note">
+        <strong>Important distinction</strong>
+        <p>
+          A sensor does not directly record a person's thoughts.
+          It measures physical signals. Researchers and algorithms
+          then look for patterns that may be associated with particular
+          activities, intentions, or commands.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- 02 PROCESSING -->
+
+    <section class="data-section">
+      <span class="section-label">02 / Signal processing</span>
+
+      <h2>Turning raw signals into usable information</h2>
+
+      <p>
+        The signals collected by sensors are not automatically meaningful
+        to a computer. Raw recordings can contain background activity,
+        interference, and other variations that make patterns difficult
+        to identify.
+      </p>
+
+      <p>
+        Before a BCI can respond, software typically processes the
+        recordings through several steps:
+      </p>
+
+      <div class="data-card-grid">
+
+        <article class="data-card">
+          <h3>Filtering</h3>
+          <p>
+            Software reduces unwanted interference and separates
+            relevant patterns from background noise.
+          </p>
+        </article>
+
+        <article class="data-card">
+          <h3>Feature extraction</h3>
+          <p>
+            The system identifies measurable characteristics of the
+            signal, such as changes in its strength or timing.
+          </p>
+        </article>
+
+        <article class="data-card">
+          <h3>Decoding</h3>
+          <p>
+            Algorithms analyze the patterns and estimate what action
+            or intention they may represent.
+          </p>
+        </article>
+
+        <article class="data-card">
+          <h3>Output</h3>
+          <p>
+            The interpreted information can become a computer command,
+            such as moving a cursor, selecting a letter, or controlling
+            an assistive device.
+          </p>
+        </article>
+
+      </div>
+
+      <p>
+        For example, a BCI designed for communication may identify
+        patterns associated with a user's attempted speech and translate
+        them into words. A movement-focused BCI may interpret patterns
+        associated with an intended movement and use them to control
+        an external device.
+      </p>
+    </section>
+
+
+    <!-- 03 INTERPRETATION -->
+
+    <section class="data-section">
+      <span class="section-label">03 / Interpretation</span>
+
+      <h2>What does the computer think the signal means?</h2>
+
+      <p>
+        Once signals have been processed, a computer uses a decoding
+        model to interpret them. These models are often trained using
+        examples of brain activity paired with known tasks or intended
+        actions.
+      </p>
+
+      <p>
+        Over time, the system learns to associate certain signal patterns
+        with particular outputs. For example, it may learn that a
+        particular pattern is associated with selecting a letter or
+        attempting a specific movement.
+      </p>
+
+      <div class="data-note">
+        <strong>An interpretation is not the same as the original signal.</strong>
+        <p>
+          A decoded word, movement estimate, or computer command is
+          an algorithm's interpretation of measured activity. It is
+          not a perfect or complete representation of everything
+          happening in someone's mind. Accuracy depends on the device,
+          the individual, the task, and the quality of the signals.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- 04 STORAGE -->
+
+    <section class="data-section">
+      <span class="section-label">04 / Storage</span>
+
+      <h2>What information might be saved?</h2>
+
+      <p>
+        A BCI may generate more than one type of digital information.
+        Depending on the device and its purpose, information may be
+        saved temporarily or stored for later use, analysis, or research.
+      </p>
+
+      <div class="data-card-grid">
+
+        <article class="data-card">
+          <h3>Raw recordings</h3>
+          <p>
+            The original measurements collected by sensors, before
+            or during processing. These may include recordings of
+            electrical activity over time.
+          </p>
+        </article>
+
+        <article class="data-card">
+          <h3>Derived features</h3>
+          <p>
+            Measurements or patterns extracted from raw recordings.
+            These may summarize characteristics that help a computer
+            recognize particular signals.
+          </p>
+        </article>
+
+        <article class="data-card">
+          <h3>Labels and model outputs</h3>
+          <p>
+            Information produced by the decoding system, such as
+            predicted words, selected commands, or estimates of
+            intended movement.
+          </p>
+        </article>
+
+        <article class="data-card">
+          <h3>Metadata</h3>
+          <p>
+            Additional information about the recording, such as its
+            time, device settings, sensor configuration, or the
+            conditions under which it was collected.
+          </p>
+        </article>
+
+      </div>
+
+      <p>
+        Not every BCI collects or stores all of these categories.
+        Some systems may process information locally and retain
+        very little, while others may save recordings or send
+        information to external servers.
+      </p>
+    </section>
+
+
+    <!-- 05 ACCESS AND SHARING -->
+
+    <section class="data-section">
+      <span class="section-label">05 / Access and sharing</span>
+
+      <h2>Who might have access to neural data?</h2>
+
+      <p>
+        Neural information may pass through several organizations
+        depending on how a BCI is designed and used. The people and
+        organizations involved can differ between a medical device,
+        a research study, and a consumer product.
+      </p>
+
+      <div class="access-list">
+
+        <article class="access-item">
+          <h3>Device manufacturers</h3>
+          <p>
+            Companies that develop BCIs may handle information needed
+            to operate, maintain, troubleshoot, or improve their devices.
+          </p>
+        </article>
+
+        <article class="access-item">
+          <h3>Researchers</h3>
+          <p>
+            Research teams may analyze recordings to evaluate device
+            performance, study neural activity, or develop improved
+            decoding methods. Research access should follow the
+            applicable consent and privacy requirements.
+          </p>
+        </article>
+
+        <article class="access-item">
+          <h3>Clinicians</h3>
+          <p>
+            Healthcare professionals may use relevant information
+            to monitor a patient's device, support treatment, or
+            evaluate progress.
+          </p>
+        </article>
+
+        <article class="access-item">
+          <h3>Cloud providers</h3>
+          <p>
+            If a device sends information to remote servers, the
+            companies operating those services may process or store
+            data on behalf of the device provider.
+          </p>
+        </article>
+
+        <article class="access-item">
+          <h3>Users</h3>
+          <p>
+            Individuals using a BCI may be able to view, manage,
+            or export some of the information generated by their
+            device, depending on the product and its settings.
+          </p>
+        </article>
+
+      </div>
+
+      <div class="data-note">
+        <strong>Storage and sharing are not inevitable.</strong>
+        <p>
+          The path that neural data takes depends on the device's
+          design, privacy settings, consent agreements, and applicable
+          laws. Some information may never leave the device, while
+          other information may be transmitted to external systems.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- TRANSITION TO ETHICS -->
+
+    <section class="privacy-section">
+
+      <h2>Why does the data lifecycle matter?</h2>
+
+      <p>
+        Understanding how neural information is collected, interpreted,
+        and stored helps us recognize that a BCI is not just a device
+        connecting the brain to a computer. It is also a system that
+        can create and handle highly personal information.
+      </p>
+
+      <p>
+        Each stage raises different questions. What information should
+        a device collect? How long should recordings be stored? Who
+        should be allowed to access them? And should users have the
+        ability to delete or restrict the use of their data?
+      </p>
+
+      <p class="question">
+        If brain activity can become digital information, who should
+        have control over it?
+      </p>
+
+      <a href="index.html#ethics" class="next-link">
+        Explore the Ethical Dilemmas →
+      </a>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

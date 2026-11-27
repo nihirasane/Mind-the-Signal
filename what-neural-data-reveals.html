@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Could Neural Data Reveal? | Mind the Signal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <div class="brand-mark">M</div>
+      <span>Mind the Signal</span>
+    </div>
+    <div class="header-note">Neural data &amp; user autonomy</div>
+  </header>
+
+  <main class="detail-page">
+    <a href="index.html" class="back-link">← Back to the main page</a>
+
+    <p class="section-kicker">Ethical dilemmas · 01</p>
+    <h1>What could neural data reveal?</h1>
+    <p class="intro">
+      Brain-computer interfaces measure activity in the nervous system.
+      But once those measurements are processed and interpreted, they may
+      reveal information beyond the original purpose of the device.
+      Understanding the difference between a signal and an inference is
+      essential to understanding neural privacy.
+    </p>
+
+    <section class="detail-section">
+      <h2>01. A signal is not a thought</h2>
+      <p>
+        Neural data begins as a measurement of biological activity.
+        Depending on the technology, a device might record electrical
+        activity through electrodes, measure changes in blood oxygenation,
+        or detect other signals associated with nervous-system activity.
+      </p>
+      <p>
+        These measurements are not direct recordings of a person's thoughts.
+        They are patterns that researchers and algorithms attempt to
+        interpret. For example, an EEG headset may detect changes in
+        electrical activity associated with attention or preparation for
+        movement, but that does not mean it can read someone's private
+        thoughts.
+      </p>
+
+      <div class="callout">
+        <strong>Key distinction:</strong> A measured signal is the data
+        collected by a device. An inference is an interpretation made from
+        that data.
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>02. What might be inferred?</h2>
+      <p>
+        The information that can be inferred depends on the device, the
+        quality of its measurements, the task being performed, and the
+        models used to interpret the data.
+      </p>
+
+      <h3>Intended movement</h3>
+      <p>
+        Some motor BCIs are designed to identify patterns associated with
+        a user's intention to move. These systems can help translate
+        attempted or imagined movements into commands for a cursor,
+        communication interface, or assistive device.
+      </p>
+
+      <h3>Attention and responses to stimuli</h3>
+      <p>
+        Certain experimental systems investigate whether neural patterns
+        change when a person attends to a particular sound, image, or task.
+        Such measurements may provide clues about responses to stimuli,
+        but they should not be treated as definitive measurements of
+        someone's attention or preferences in everyday life.
+      </p>
+
+      <h3>Health-related patterns</h3>
+      <p>
+        Neural recordings may help researchers or clinicians observe
+        changes associated with neurological conditions, sleep, or
+        treatment over time. In a medical setting, this information may
+        support diagnosis or monitoring when interpreted alongside other
+        clinical evidence.
+      </p>
+    </section>
+
+    <section class="detail-section">
+      <h2>03. Why interpretation is uncertain</h2>
+      <p>
+        Neural signals are complex. The same person may produce different
+        measurements depending on fatigue, movement, stress, electrode
+        placement, surrounding noise, or the task they are completing.
+      </p>
+      <p>
+        Machine-learning systems identify statistical patterns in data.
+        Their outputs are therefore estimates, not guaranteed explanations
+        of what a person is thinking or feeling.
+      </p>
+      <p>
+        A model trained to recognize a specific movement in a controlled
+        experiment may not work equally well in a different environment.
+        A result that is useful for one person or task may not generalize
+        to another.
+      </p>
+
+      <div class="callout">
+        <strong>Why this matters:</strong> An organization could make
+        decisions based on an inaccurate inference. A prediction about
+        attention, emotion, or health should not automatically be treated
+        as a fact about an individual.
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>04. The risk of combining datasets</h2>
+      <p>
+        Neural recordings do not always exist in isolation. They may be
+        associated with account information, timestamps, device identifiers,
+        location data, or information about the activity a person was
+        performing.
+      </p>
+      <p>
+        Combining datasets can make information more revealing than any
+        individual dataset appears to be. Even if a recording is separated
+        from a person's name, other information may help connect it back
+        to an identifiable individual.
+      </p>
+      <p>
+        This is known as re-identification. It is one reason that removing
+        names from a dataset does not automatically make the information
+        impossible to trace back to someone.
+      </p>
+    </section>
+
+    <section class="detail-section">
+      <h2>05. The autonomy question</h2>
+      <p>
+        A person may agree to share neural measurements for one purpose,
+        such as controlling an assistive device or participating in
+        research. But they may not expect those same measurements to be
+        used to develop unrelated predictions or products.
+      </p>
+      <p>
+        This creates a question of control: should consent to collect
+        neural signals also authorize every future interpretation that
+        might be made from them?
+      </p>
+      <div class="callout">
+        <strong>Consider:</strong> If a device collects data to help you
+        control a computer, should its provider also be allowed to use
+        those recordings to estimate your attention or emotional responses?
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <h2>Continue exploring</h2>
+      <p>
+        If neural data can support sensitive inferences, who should be
+        allowed to use those inferences—and could they influence a
+        person's opportunities or decisions?
+      </p>
+      <a href="neural-data-influence.html" class="back-link">
+        Next: Could neural data be used to influence people? →
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Mind the Signal</span>
+      <span>Understanding neural data and autonomy</span>
+    </div>
+  </footer>
+</body>
+</html>

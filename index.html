@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An interactive guide to brain-computer interfaces, neural data, and the ethics of user autonomy." />
+  <title>Mind the Signal — BCI & Neural Data Ethics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">∿</span><span>MIND THE SIGNAL</span></div>
+    <div class="header-note">A student guide to brain-computer interfaces &amp; neural data</div>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">Technology · Privacy · Autonomy</div>
+    <h1>Who gets to know<br>what your brain knows?</h1>
+    <p>Brain-computer interfaces could transform medicine and human-computer interaction. But when neural signals become data, who controls what they reveal, how they are used, and where they go?</p>
+    <div class="hero-meta">
+      <span class="pill">An interactive explainer</span>
+      <span class="pill">Designed for college-age readers</span>
+      <span class="pill">Explore · Question · Decide</span>
+    </div>
+  </section>
+
+  <main>
+    <div class="tabs-shell">
+      <nav class="tab-list" role="tablist" aria-label="Website sections">
+        <button class="tab-button" id="tab-understanding" role="tab" aria-selected="true" aria-controls="panel-understanding" tabindex="0">
+          <span class="tab-number">01</span><span>Understanding BCIs</span>
+        </button>
+        <button class="tab-button" id="tab-ethics" role="tab" aria-selected="false" aria-controls="panel-ethics" tabindex="-1">
+          <span class="tab-number">02</span><span>Ethical dilemmas</span>
+        </button>
+        <button class="tab-button" id="tab-decide" role="tab" aria-selected="false" aria-controls="panel-decide" tabindex="-1">
+          <span class="tab-number">03</span><span>You decide</span>
+        </button>
+      </nav>
+
+      <section class="panel" id="panel-understanding" role="tabpanel" aria-labelledby="tab-understanding">
+        <div class="section-kicker">The foundations</div>
+        <h2>Understanding BCIs</h2>
+        <p class="intro">Start with what a brain-computer interface does, how neural signals become information, and why medical applications are an important part of the story.</p>
+        <div class="topic-grid">
+          <a href="how-bcis-work.html" class="topic-card topic-link">
+            <div class="topic-icon" aria-hidden="true">⌁</div>
+            <h3>01 · How BCIs work today</h3>
+            <p>Explore how brain-computer interfaces translate neural activity into commands and where the technology stands today.</p>
+            <ul class="prompt-list">
+              <li>What is a BCI? Input, processing, output.</li>
+              <li>Non-invasive vs. invasive approaches.</li>
+              <li>Research-stage systems vs. approved systems.</li>
+              <li>What can current systems reliably do?</li>
+            </ul>
+            <p class="card-cta">Explore this topic →</p>
+          </a>         
+          <a href="medical-applications.html" class="topic-card topic-link">
+            <div class="topic-icon" aria-hidden="true">✚</div>
+            <h3>02 · Where medical therapy fits</h3>
+            <p>Discover how BCIs are being developed to restore communication, movement, and independence.</p>
+            <ul class="prompt-list">
+              <li>Communication and movement support.</li>
+              <li>Assistive technologies and rehabilitation.</li>
+              <li>Potential benefits and limitations.</li>
+              <li>Therapeutic vs. enhancement applications.</li>
+            </ul>
+            <p class="card-cta">Explore this topic →</p>
+          </a>
+          <a href="neural-data.html" class="topic-card topic-link full-width-card">
+            <div class="topic-icon" aria-hidden="true">▤</div>
+            <h3>03 · From neural signal to stored data</h3>
+            <p>Follow the journey from electrical activity in the brain to digital information that can be interpreted and stored.</p>
+            <ul class="prompt-list">
+              <li>How neural signals are collected.</li>
+              <li>Signal processing and neural decoding.</li>
+              <li>What information gets stored?</li>
+              <li>Who has access to neural data?</li>
+            </ul>
+            <p class="card-cta">Explore this topic →</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-ethics" role="tabpanel" aria-labelledby="tab-ethics" hidden>
+        <div class="section-kicker">The stakes</div>
+        <h2>Ethical dilemmas for user autonomy</h2>
+        <p class="intro">Neural data can be sensitive even when it does not reveal a person's thoughts directly. Explore the power imbalance that can emerge when organizations collect, interpret, and control access to it.</p>
+        <div class="topic-grid">
+          <a href="what-neural-data-reveals.html" class="topic-card topic-link">
+            <div class="topic-icon" aria-hidden="true">◉</div>
+            <h3>01 · What could neural data reveal?</h3>
+            
+            <ul class="prompt-list">
+              <li>Intended movement, attention, or responses to stimuli.</li>
+              <li>Health-related patterns or changes over time.</li>
+              <li>Why inferences are probabilistic and context-dependent.</li>
+              <li>Risks of re-identification or combining datasets.</li>
+            </ul>
+          </a>
+          <a href="neural-data-influence.html" class="topic-card topic-link">
+            <div class="topic-icon" aria-hidden="true">◇</div>
+            <h3>02 · Could neural data be used to influence people?</h3>
+            
+            <ul class="prompt-list">
+              <li>Targeted advertising or personalized persuasion.</li>
+              <li>Workplace, school, insurance, or consumer profiling.</li>
+              <li>Feedback loops and algorithmic nudging.</li>
+              <li>Consent, meaningful choice, and the right to opt out.</li>
+            </ul>
+          </a>
+          <a href="neural-data-laws.html" class="topic-card topic-link full-width-card">
+            <div class="topic-icon" aria-hidden="true">⚖</div>
+            <h3>03 · Law, regulation, and the gaps</h3>
+            
+            <ul class="prompt-list">
+              <li>Health privacy frameworks and when they apply (for example, HIPAA in the U.S.).</li>
+              <li>Consumer privacy laws and the definition of sensitive personal data.</li>
+              <li>State-level neural-data laws and their scope, definitions, and exemptions.</li>
+              <li>Gaps: non-health consumer devices, inferred data, consent fatigue, secondary use, deletion, and enforcement.</li>
+              <li>Questions for the reader: who is covered, what data is covered, and what rights can a person exercise?</li>
+            </ul>
+          </a>
+        </div>
+      
+      </section>
+
+      <section class="panel" id="panel-decide" role="tabpanel" aria-labelledby="tab-decide" hidden>
+        <div class="section-kicker">Interactive case studies</div>
+        <h2>You decide.</h2>
+        <p class="intro">Real-world scenarios. There may not be one perfect answer. Choose a response, see the trade-offs, and read further about the actual situation.</p>
+        <div class="scenario-layout">
+          <aside class="scenario-nav" aria-label="Choose an ethical dilemma" id="scenario-nav"></aside>
+          <div>
+            <div class="progress" aria-label="Scenario progress"><span id="progress-fill"></span></div>
+            <article class="scenario-card" aria-live="polite">
+              <span class="scenario-tag" id="scenario-tag">Scenario 1 of 5</span>
+              <h3 id="scenario-title">A device that learns from you</h3>
+              <p id="scenario-story"></p>
+              <p><strong>Your decision:</strong></p>
+              <div class="choice-list" id="choice-list"></div>
+              <button class="decision-button" id="submit-choice">Lock in my choice</button>
+              <div class="feedback" id="feedback" hidden aria-live="polite"></div>
+              <div class="scenario-reading" id="scenario-reading"></div>
+              <div class="scenario-controls">
+                <button class="secondary-button" id="prev-scenario">← Previous</button>
+                <button class="secondary-button" id="next-scenario">Next scenario →</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>Mind the Signal · A student project on BCI ethics</span>
+      <span>Educational resource, not legal or medical advice · <span id="year"></span></span>
+    </div>
+  </footer>
+
+  <script>
+    // Three-tab navigation with keyboard support.
+    const tabs = [...document.querySelectorAll('[role="tab"]')];
+    const panels = [...document.querySelectorAll('[role="tabpanel"]')];
+    function activateTab(tab, moveFocus = false) {
+      tabs.forEach((item, index) => {
+        const selected = item === tab;
+        item.setAttribute('aria-selected', String(selected));
+        item.tabIndex = selected ? 0 : -1;
+        panels[index].hidden = !selected;
+      });
+      if (moveFocus) tab.focus();
+    }
+    tabs.forEach((tab, index) => {
+      tab.addEventListener('click', () => activateTab(tab));
+      tab.addEventListener('keydown', event => {
+        let next = index;
+        if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+        else if (event.key === 'ArrowLeft') next = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === 'Home') next = 0;
+        else if (event.key === 'End') next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        activateTab(tabs[next], true);
+      });
+    });
+
+    // Starter dilemmas. Edit the wording, choices, and reflection prompts as your research develops.
+    
+const scenarios = [
+  {
+    title: "Who gets to learn from your brain data?",
+    tag: "Consent & secondary use",
+
+    story: "You use a consumer EEG headband to track your sleep and concentration. Months later, you learn that the company has used recordings from users to help train an AI model of the brain. The company says the data was de-identified and used to improve its products, but you do not remember explicitly agreeing to AI training when you signed up. You wanted a personal wellness tool, not to contribute your brain recordings to a commercial AI system.",
+
+    choices: [
+      "Accept the use of de-identified data. Improving the technology could benefit other users.",
+      "Allow data use only when the company obtains separate, informed consent for AI training.",
+      "Do not allow neural recordings to be used for purposes beyond the original service."
+    ],
+
+    reflections: [
+  "By accepting de-identified data use, you are prioritizing scientific progress and the potential benefits of AI development. However, de-identification does not necessarily eliminate every privacy risk. How much uncertainty about future data use are you willing to accept in exchange for technological advancement?",
+
+  "By requiring separate, informed consent, you are supporting transparency and giving users greater control over how their neural recordings are used. This approach still allows companies to develop AI models, but places responsibility on them to clearly explain new purposes and obtain permission. How specific should consent have to be?",
+
+  "By rejecting secondary use entirely, you are prioritizing individual privacy and limiting how companies can use sensitive neural information beyond its original purpose. However, this could also restrict opportunities for research and technological development. Should users have the right to restrict even potentially beneficial uses of their data?"
+],
+
+    readMore: [
+      {
+        title: "The Scramble for Your Brain Data — Science / Pulitzer Center",
+        url: "https://pulitzercenter.org/stories/scramble-your-brain-data",
+        description: "An investigation into consumer EEG companies, AI brain models, and the use of recordings from Muse users."
+      },
+      {
+        title: "The Scramble for Your Brain Data — PubMed",
+        url: "https://pubmed.ncbi.nlm.nih.gov/42986936/",
+        description: "Publication information for the November 2026 Science investigation."
+      }
+    ]
+  },
+
+  {
+    title: "Can a school measure your attention?",
+    tag: "Education & fairness",
+
+    story: "Imagine attending a school that introduces EEG headbands during class. The devices estimate students' attention levels and display the results through a dashboard. School administrators describe the technology as a way to improve learning, but students and parents question whether a brain-based attention score can accurately represent learning. Some worry that the information could eventually influence how teachers perceive individual students. A similar program at a primary school in China was suspended in 2019 following public criticism.",
+
+    choices: [
+      "Allow the technology if it is used only to help teachers evaluate their lessons, not individual students.",
+      "Allow students to participate only with informed consent and a genuine option to opt out.",
+      "Reject classroom neural monitoring because students should not have to share brain data to receive an education."
+    ],
+
+    reflections: [
+  "By allowing teachers to use aggregate attention data, you are prioritizing potential improvements to classroom instruction while attempting to protect individual students from being evaluated by their neural data. However, even group-level monitoring raises questions about whether students should be monitored without choosing to participate. Where should schools draw that boundary?",
+
+  "By requiring informed consent and a genuine opt-out, you are recognizing students' autonomy while allowing those who choose to participate to benefit from the technology. However, students may still feel pressure to participate when their peers and teachers are involved. What would make opting out genuinely voluntary?",
+
+  "By rejecting classroom neural monitoring, you are prioritizing student privacy and the principle that access to education should not depend on sharing sensitive personal information. However, this also means giving up a potential tool for understanding classroom engagement. Should educational benefits ever justify collecting neural information from students?"
+],
+    readMore: [
+      {
+        title: "Chinese primary school stops using headbands to study pupils' concentration — South China Morning Post",
+        url: "https://www.scmp.com/news/china/society/article/3035983/chinese-primary-school-stops-using-headbands-study-pupils",
+        description: "Reports on the 2019 BrainCo headband program and the public response that led to its suspension."
+      },
+      {
+        title: "Chinese parents stop school from using brain-monitoring headbands — Abacus",
+        url: "https://www.scmp.com/abacus/news-bites/article/3035951/chinese-parents-stop-school-using-brain-monitoring-headbands",
+        description: "A shorter account of parents' concerns about student privacy and classroom monitoring."
+      }
+    ]
+  },
+
+  {
+    title: "Your brain data at work",
+    tag: "Employment & power",
+
+    story: "A construction company introduces EEG-equipped safety helmets that monitor workers for signs of fatigue. The company describes the system as a way to prevent accidents, but workers wonder who can access the recordings and whether the information could be used to evaluate their performance. Some employees worry that declining to wear the device could make them appear less committed to workplace safety. EEG-based fatigue-monitoring helmets have already been reported at construction sites in China.",
+
+    choices: [
+      "Support the technology because identifying fatigue could help prevent workplace accidents.",
+      "Allow monitoring only with clear limits on data access, retention, and use in employee evaluations.",
+      "Reject the system unless workers can genuinely refuse participation without workplace consequences."
+    ],
+
+   reflections: [
+  "By supporting fatigue monitoring, you are prioritizing workplace safety and the possibility of preventing accidents before they happen. However, neural monitoring could also create opportunities for employers to collect information beyond what is necessary for safety. How can workers benefit from this technology without sacrificing their privacy?",
+
+  "By requiring limits on access, retention, and employee evaluations, you are attempting to balance workplace safety with workers' privacy. Your decision recognizes that collecting neural data for safety does not automatically justify using it to judge employee performance. Who should be responsible for enforcing these limits?",
+
+  "By requiring workers to be able to refuse participation without consequences, you are prioritizing employee autonomy and recognizing the power imbalance between employers and workers. However, this may limit how widely a potentially useful safety system can be implemented. Should workplace safety technologies ever be mandatory?"
+],
+
+    readMore: [
+      {
+        title: "The Scramble for Your Brain Data — Science / Pulitzer Center",
+        url: "https://pulitzercenter.org/stories/scramble-your-brain-data",
+        description: "Investigates the collection and use of neural recordings from consumer neurotechnology."
+      },
+      {
+        title: "Brain-wearable makers left AI training on users' brain data out of their privacy policies — Inside BCI",
+        url: "https://insidebci.com/policy/2026-11-07-science-investigation-consumer-eeg-brain-data-ai-foundation-models-privacy-policies/",
+        description: "Summarizes the 2026 reporting, including the use of EEG-equipped helmets for workplace fatigue monitoring in China."
+      }
+    ]
+  },
+
+  {
+    title: "The personalized advertisement",
+    tag: "Manipulation & autonomy",
+
+    story: "Imagine that a consumer neurotechnology company develops a system that uses inferred engagement patterns from a headset to personalize advertisements. The company claims that its system can identify which content captures a user's attention and use that information to recommend relevant products. You are told that this feature is optional, but you wonder whether neural information should be used for commercial persuasion at all. Although this exact advertising scenario is hypothetical, researchers have raised concerns about the potential use of neural data for behavioral profiling and manipulation.",
+
+    choices: [
+      "Allow personalization if users are clearly informed that neural information is being used.",
+      "Allow it only with separate, specific opt-in consent and an easy way to withdraw.",
+      "Prohibit the use of neural inferences for targeted advertising, even when users opt in."
+    ],
+
+    reflections: [
+  "By allowing personalization with clear disclosure, you are prioritizing consumer choice and the potential convenience of more relevant advertisements. However, simply informing users does not necessarily prevent companies from exploiting information about their behavior. Is knowing that your neural data is being used enough to protect your autonomy?",
+
+  "By requiring separate opt-in consent and an easy withdrawal process, you are emphasizing meaningful user control. This approach allows individuals to make an informed decision without automatically accepting neural-data advertising as part of another service. But how can companies ensure that consent remains voluntary and understandable?",
+
+  "By prohibiting targeted advertising based on neural inferences, you are drawing a boundary between personal information and commercial persuasion. This approach prioritizes autonomy even when users might voluntarily agree to personalization. Should certain uses of neural data remain off-limits regardless of consent?"
+],
+    readMore: [
+      {
+        title: "Balancing Emerging Neurotechnology Benefits and Privacy Considerations — OECD",
+        url: "https://www.oecd.org/en/publications/neurodata-governance_0ba61a20-en/full-report/component-4.html",
+        description: "Explores the risks of sensitive neural inferences, opaque data processing, and behavioral manipulation."
+      },
+      {
+        title: "The Rise of Neurotech and the Risks for Our Brain Data — New America",
+        url: "https://www.newamerica.org/insights/the-rise-of-neurotech-and-the-risks-for-our-brain-data/",
+        description: "Discusses privacy risks and the potential for behavioral profiling as consumer neurotechnology develops."
+      }
+    ]
+  },
+
+  {
+    title: "Can you really delete your brain data?",
+    tag: "Ownership & control",
+
+    story: "You purchase a consumer EEG headset and later decide to stop using it. When you request access to your recordings and ask the company to delete them, you discover that your data has been stored in the company's cloud system. You are also concerned about whether copies have been shared or incorporated into other datasets. A similar dispute occurred in Chile, where a user challenged Emotiv over access to and storage of his neural data. In 2023, Chile's Supreme Court ruled in his favor and ordered the deletion of the stored information associated with his device use.",
+
+    choices: [
+      "Accept deletion of your account and raw recordings, even if some derived information remains.",
+      "Request a full explanation of all retained data, including copies, derived information, and third-party sharing.",
+      "Expect deletion to cover all identifiable neural information and future use, subject to clearly explained legal exceptions."
+    ],
+
+    reflections: [
+  "By accepting deletion of your account and raw recordings while allowing some derived information to remain, you are recognizing that deleting original data may not automatically remove information already generated from it. However, derived information could still reveal things about you. When does retained information become just as sensitive as the original recording?",
+
+  "By requesting a full explanation of retained data, copies, derived information, and third-party sharing, you are prioritizing transparency before deciding whether the company's deletion process is sufficient. This approach recognizes that users cannot meaningfully exercise control without understanding where their information has gone. What level of transparency should companies be required to provide?",
+
+  "By expecting deletion to cover all identifiable neural information and future use, you are prioritizing long-term control over your personal data. This approach recognizes that deleting an account should mean more than removing access to an application. However, legal obligations, research records, and previously trained AI systems may complicate complete deletion. What should companies be required to remove, and what exceptions should be permitted?"
+],
+    readMore: [
+      {
+        title: "Effects of the first successful lawsuit against a consumer neurotechnology company for violating brain data privacy — Nature Biotechnology",
+        url: "https://www.nature.com/articles/s41587-024-02303-2",
+        description: "Explains the 2023 Chilean Supreme Court case involving Emotiv and the handling of a user's neural recordings."
+      },
+      {
+        title: "Girardi v. Emotiv — Chilean Supreme Court case summary",
+        url: "https://www.csjn.gov.ar/dbre/verNoticia.do?idNoticia=7595",
+        description: "A summary of the court's ruling, including its order to delete stored neural information."
+      }
+    ]
+  }
+];
+
+
+    let currentScenario = 0;
+    const nav = document.getElementById('scenario-nav');
+    const title = document.getElementById('scenario-title');
+    const tag = document.getElementById('scenario-tag');
+    const story = document.getElementById('scenario-story');
+    const choices = document.getElementById('choice-list');
+    const reading = document.getElementById('scenario-reading');
+    const feedback = document.getElementById('feedback');
+    const progress = document.getElementById('progress-fill');
+    const prev = document.getElementById('prev-scenario');
+    const next = document.getElementById('next-scenario');
+
+    function renderScenario() {
+      const item = scenarios[currentScenario];
+      title.textContent = item.title;
+      tag.textContent = `Scenario ${currentScenario + 1} of ${scenarios.length} · ${item.tag}`;
+      story.textContent = item.story;
+      reading.innerHTML = `
+        <h4>Read more about this issue</h4>
+        <ul>
+          ${item.readMore.map(resource => `
+            <li>
+              <a href="${resource.url}" target="_blank" rel="noopener noreferrer">
+                ${resource.title}
+              </a>
+              <p>${resource.description}</p>
+            </li>
+          `).join('')}
+        </ul>
+      `;      
+      progress.style.width = `${((currentScenario + 1) / scenarios.length) * 100}%`;
+      choices.innerHTML = '';
+      item.choices.forEach((choice, index) => {
+        const label = document.createElement('label');
+        label.className = 'choice-option';
+        const input = document.createElement('input');
+        input.type = 'radio';
+        input.name = 'scenario-choice';
+        input.value = index;
+        const span = document.createElement('span');
+        span.textContent = choice;
+        label.append(input, span);
+        choices.append(label);
+      });
+      feedback.hidden = true;
+      feedback.textContent = '';
+      prev.disabled = currentScenario === 0;
+      next.disabled = currentScenario === scenarios.length - 1;
+      [...nav.children].forEach((button, index) => button.setAttribute('aria-pressed', String(index === currentScenario)));
+    }
+
+    scenarios.forEach((item, index) => {
+      const button = document.createElement('button');
+      button.className = 'scenario-choice';
+      button.type = 'button';
+      button.innerHTML = `${String(index + 1).padStart(2, '0')} · ${item.title}<small>${item.tag}</small>`;
+      button.addEventListener('click', () => { currentScenario = index; renderScenario(); });
+      nav.append(button);
+    });
+
+    document.getElementById('submit-choice').addEventListener('click', () => {
+      const selected = document.querySelector('input[name="scenario-choice"]:checked');
+
+      if (!selected) {
+        feedback.hidden = false;
+        feedback.textContent = 'Choose an option first. There is no right answer—this is a chance to examine the trade-offs.';
+        return;
+      }
+
+      const selectedIndex = Number(selected.value);
+      const reflection = scenarios[currentScenario].reflections[selectedIndex];
+
+      feedback.hidden = false;
+      feedback.textContent = `You chose option ${selectedIndex + 1}. ${reflection}`;
+    });
+    
+    prev.addEventListener('click', () => { if (currentScenario > 0) { currentScenario--; renderScenario(); } });
+    next.addEventListener('click', () => { if (currentScenario < scenarios.length - 1) { currentScenario++; renderScenario(); } });
+    renderScenario();
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

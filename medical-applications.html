@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Applications | Mind the Signal</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    /* Page-specific styling */
+    .medical-hero {
+      padding: 75px 25px 55px;
+      background: linear-gradient(135deg, #101d35, #193d60);
+      color: white;
+    }
+
+    .medical-hero-inner {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .medical-hero .eyebrow {
+      color: #80d6d1;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .medical-hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      line-height: 1.08;
+      max-width: 800px;
+      margin: 18px 0;
+    }
+
+    .medical-hero .subtitle {
+      max-width: 700px;
+      color: #d5e3ef;
+      font-size: 1.15rem;
+      line-height: 1.7;
+    }
+
+    .medical-content {
+      max-width: 1000px;
+      margin: auto;
+      padding: 45px 25px 85px;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 700;
+      margin-bottom: 35px;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+
+    .intro-text {
+      font-size: 1.1rem;
+      line-height: 1.85;
+      color: #536176;
+      max-width: 850px;
+      margin-bottom: 35px;
+    }
+
+    .application-overview {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+      margin: 35px 0 65px;
+    }
+
+    .overview-card {
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 25px;
+    }
+
+    .overview-card .number {
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+    }
+
+    .overview-card h3 {
+      color: var(--navy);
+      margin: 12px 0;
+      font-size: 1.35rem;
+    }
+
+    .overview-card p {
+      color: #536176;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .medical-section {
+      margin: 65px 0;
+      scroll-margin-top: 30px;
+    }
+
+    .section-label {
+      color: var(--blue);
+      font-weight: 800;
+      font-size: 0.8rem;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .medical-section h2 {
+      color: var(--navy);
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      margin: 10px 0 20px;
+    }
+
+    .medical-section p {
+      color: #536176;
+      line-height: 1.85;
+      margin: 15px 0;
+    }
+
+    .research-highlight {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      gap: 30px;
+      align-items: center;
+      margin: 30px 0;
+      padding: 25px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+    }
+
+    .research-highlight img {
+      width: 100%;
+      height: 290px;
+      object-fit: cover;
+      border-radius: 12px;
+      background: #e8eef4;
+    }
+
+    .image-caption {
+      font-size: 0.82rem;
+      color: #718096;
+      line-height: 1.5;
+      margin-top: 10px;
+    }
+
+    .image-caption a {
+      color: var(--blue);
+    }
+
+    .research-highlight h3 {
+      color: var(--navy);
+      font-size: 1.35rem;
+      margin: 0 0 12px;
+    }
+
+    .research-highlight p {
+      margin: 10px 0;
+    }
+
+    .research-note {
+      background: #edf5f7;
+      border-left: 4px solid #4ba9aa;
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin: 30px 0;
+    }
+
+    .research-note strong {
+      color: var(--navy);
+    }
+
+    .research-note p {
+      margin: 8px 0 0;
+    }
+
+    .future-section {
+      background: #12243d;
+      color: white;
+      border-radius: 18px;
+      padding: 35px;
+      margin-top: 70px;
+    }
+
+    .future-section h2 {
+      color: white;
+      margin-top: 0;
+    }
+
+    .future-section p {
+      color: #d5e3ef;
+      line-height: 1.8;
+    }
+
+    .ethics-transition {
+      margin-top: 35px;
+      padding-top: 25px;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      color: #a9e4df;
+      font-weight: 700;
+    }
+
+    .ethics-link {
+      display: inline-block;
+      margin-top: 12px;
+      color: white;
+      text-decoration: none;
+      border: 1px solid #80d6d1;
+      padding: 11px 17px;
+      border-radius: 8px;
+      font-weight: 700;
+    }
+
+    .ethics-link:hover {
+      background: rgba(128,214,209,0.12);
+    }
+
+    @media (max-width: 700px) {
+      .application-overview,
+      .research-highlight {
+        grid-template-columns: 1fr;
+      }
+
+      .research-highlight img {
+        height: 240px;
+      }
+
+      .future-section {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="medical-hero">
+    <div class="medical-hero-inner">
+      <p class="eyebrow">Understanding BCIs / Medical Applications</p>
+      <h1>Restoring Communication and Movement</h1>
+      <p class="subtitle">
+        Beyond technological innovation, brain-computer interfaces offer
+        new possibilities for people living with neurological disabilities.
+      </p>
+    </div>
+  </header>
+
+  <main class="medical-content">
+
+    <a href="index.html" class="back-link">← Back to Understanding BCIs</a>
+
+    <p class="intro-text">
+      For someone who has lost the ability to speak or move because of a
+      neurological condition, everyday activities can become incredibly
+      difficult. Conditions such as spinal cord injuries, strokes,
+      amyotrophic lateral sclerosis (ALS), and cerebral palsy can interfere
+      with a person's ability to communicate or control their muscles.
+      <br><br>
+      Brain-computer interfaces offer a promising way to address some of
+      these challenges. By interpreting patterns of brain activity, BCIs
+      can allow individuals to communicate through a computer, control
+      assistive devices, or interact with technologies that support movement.
+    </p>
+
+    <div class="application-overview">
+
+      <article class="overview-card">
+        <span class="number">01 / COMMUNICATION</span>
+        <h3>Giving people their voice back</h3>
+        <p>
+          BCIs can translate patterns of brain activity associated with
+          attempted speech into words or spoken output.
+        </p>
+      </article>
+
+      <article class="overview-card">
+        <span class="number">02 / MOVEMENT</span>
+        <h3>Helping people move again</h3>
+        <p>
+          BCIs can connect brain activity to assistive technologies,
+          including prosthetic limbs, robotic devices, and exoskeletons.
+        </p>
+      </article>
+
+    </div>
+
+    <section class="medical-section" id="communication">
+      <span class="section-label">01 / Speech and communication</span>
+      <h2>Giving people their voice back</h2>
+
+      <p>
+        Neurological conditions such as ALS can affect the muscles used
+        for speaking, even when a person still knows exactly what they
+        want to say. Researchers are developing BCIs that interpret
+        patterns of brain activity associated with attempted speech
+        and convert them into text or synthesized speech.
+      </p>
+
+      <p>
+        Some systems are even designed to produce speech that resembles
+        a person's original voice. Instead of relying on physical speech,
+        the user attempts to form words, and the BCI translates the
+        corresponding brain activity into communication.
+      </p>
+
+      <div class="research-highlight">
+        <div>
+          <!-- Replace this placeholder with an approved image file or image URL. -->
+          <img
+            src="images/casey-harrell.jpg"
+            alt="Casey Harrell, a participant in speech brain-computer interface research"
+            onerror="this.style.display='none';"
+          >
+          <p class="image-caption">
+            Casey Harrell participated in UC Davis research developing
+            a speech brain-computer interface.
+            <a href="https://www.ucdavis.edu/news/brain-computer-interface-allows-man-als-speak" target="_blank" rel="noopener">
+              UC Davis Health
+            </a>
+          </p>
+        </div>
+
+        <div>
+          <h3>A voice through brain signals</h3>
+          <p>
+            In a UC Davis research study, a participant named Casey Harrell,
+            who lives with ALS, used an implanted BCI to communicate.
+            Electrodes recorded brain activity associated with attempted
+            speech, and a computer system translated those signals into
+            spoken words.
+          </p>
+          <p>
+            The study demonstrated how brain signals could support
+            communication for someone who can no longer rely on
+            conventional speech.
+          </p>
+          <p>
+            <a href="https://www.ucdavis.edu/news/brain-computer-interface-allows-man-als-speak" target="_blank" rel="noopener">
+              Explore UC Davis Health research →
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="research-note">
+        <strong>What are the limitations?</strong>
+        <p>
+          Speech BCIs are still being developed. Some systems require
+          implanted electrodes and extensive training. Accuracy and
+          communication speed can vary, and systems may need to be
+          recalibrated over time.
+        </p>
+      </div>
+    </section>
+
+    <section class="medical-section" id="movement">
+      <span class="section-label">02 / Motor function</span>
+      <h2>Helping people move again</h2>
+
+      <p>
+        Movement depends on signals traveling between the brain, spinal
+        cord, and muscles. A stroke or spinal cord injury can interrupt
+        this communication, making it difficult or impossible to control
+        certain movements.
+      </p>
+
+      <p>
+        Researchers are exploring ways for BCIs to interpret a person's
+        intended movement and use that information to control an external
+        device. These devices may include robotic arms, prosthetics,
+        exoskeletons, or systems that stimulate muscles during rehabilitation.
+      </p>
+
+      <div class="research-highlight">
+        <div>
+          <!-- Replace this placeholder with an approved image file or image URL. -->
+          <img
+            src="images/gert-jan-oskam.jpg"
+            alt="Research participant Gert-Jan Oskam using a brain-spine interface"
+            onerror="this.style.display='none';"
+          >
+          <p class="image-caption">
+            Gert-Jan Oskam participated in research on a digital
+            brain-spine interface.
+            <a href="https://actu.epfl.ch/news/an-entire-brain-machine-interface-on-a-chip/" target="_blank" rel="noopener">
+              EPFL
+            </a>
+          </p>
+        </div>
+
+        <div>
+          <h3>Reconnecting the brain and body</h3>
+          <p>
+            In a notable research demonstration, scientists developed
+            a brain-spine interface for a man named Gert-Jan Oskam, who
+            had experienced a spinal cord injury.
+          </p>
+          <p>
+            The system interpreted his intended movements and transmitted
+            that information to a device that stimulated spinal regions
+            involved in movement. With the system's assistance, he was
+            able to stand and walk.
+          </p>
+          <p>
+            <a href="https://www.epfl.ch/labs/tne/current-research/brain-computer-interfaces/" target="_blank" rel="noopener">
+              Explore EPFL's brain-spine interface research →
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="research-note">
+        <strong>What are the limitations?</strong>
+        <p>
+          These technologies often require specialized equipment,
+          extensive training, and careful calibration. Movement achieved
+          with a BCI does not necessarily mean that natural movement has
+          permanently recovered. Researchers are still studying how
+          these systems can become more reliable and accessible.
+        </p>
+      </div>
+    </section>
+
+    <section class="future-section">
+      <h2>What does the future look like?</h2>
+
+      <p>
+        Medical BCIs have the potential to change how people communicate,
+        move, and interact with the world. However, many of these systems
+        are still experimental and are being evaluated through research
+        studies and clinical trials.
+      </p>
+
+      <p>
+        Beyond improving accuracy and reliability, researchers must also
+        consider safety, accessibility, long-term use, and the ability
+        of individuals to control their own devices and information.
+      </p>
+
+      <div class="ethics-transition">
+        Medical BCIs are designed to give people greater independence.
+        But what happens to the information collected along the way?
+
+        <br>
+
+        <a href="neural-data.html" class="ethics-link">
+          Next: Understanding Neural Data →
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+</body>
+</html>
